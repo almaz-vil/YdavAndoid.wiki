@@ -1,5 +1,6 @@
 
 <body>
+[Privacy Policy](PrivacyPolicy.html)
 <h1>Удалённое управление телефоном</h1>
 <div class="home" style="{color: black;
 			position: relative;
